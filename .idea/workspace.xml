@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ee32c1b2-68e4-448e-b576-0bca999257e2" name="Changes" comment="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/bookings.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data_loader.py" beforeDir="false" afterPath="$PROJECT_DIR$/data_loader.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/analytics/guest_arrivals.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/analytics/guest_arrivals.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/analytics/guest_origins.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/analytics/guest_origins.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/introduction/meet_team.py" beforeDir="false" afterPath="$PROJECT_DIR$/pages/introduction/meet_team.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3LXAE4gJpnzpT37IGi9GqJ9toai" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.guest_arrivals.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/wille/PycharmProjects/motorcoach-dashboard/pages/introduction/profile_images",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "advanced.settings"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\wille\PycharmProjects\motorcoach-dashboard\pages\introduction\profile_images" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ee32c1b2-68e4-448e-b576-0bca999257e2" name="Changes" comment="" />
+      <created>1793589945550</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793589945550</updated>
+      <workItem from="1793589950436" duration="7790000" />
+      <workItem from="1793827121360" duration="1735000" />
+      <workItem from="1794104805071" duration="11051000" />
+      <workItem from="1794518136415" duration="496000" />
+      <workItem from="1794518747502" duration="1736000" />
+      <workItem from="1794617706625" duration="429000" />
+      <workItem from="1794752371260" duration="593000" />
+      <workItem from="1794767885136" duration="9003000" />
+      <workItem from="1795048204243" duration="5704000" />
+      <workItem from="1795122324846" duration="52000" />
+      <workItem from="1795122399283" duration="2860000" />
+      <workItem from="1795477417295" duration="240000" />
+      <workItem from="1795477680039" duration="5601000" />
+      <workItem from="1795902562863" duration="598000" />
+      <workItem from="1795906524618" duration="24871000" />
+      <workItem from="1796759381321" duration="6340000" />
+    </task>
+    <task id="LOCAL-00001" summary="Added all graphs directly into the code to make it easier to make global changes">
+      <option name="closed" value="true" />
+      <created>1793606878445</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1793606878445</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1794190555274</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1794190555274</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1794799227585</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1794799227585</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1794870773956</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1794870773956</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1795068114880</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1795068114881</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1795117005440</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1795117005440</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1795122487115</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1795122487115</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1795910437642</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795910437642</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1795912724512</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1795912724512</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1796054646475</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1796054646475</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them.">
+      <option name="closed" value="true" />
+      <created>1796329511235</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796329511235</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Added all graphs directly into the code to make it easier to make global changes" />
+    <MESSAGE value="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them." />
+    <option name="LAST_COMMIT_MESSAGE" value="Created descriptions for graphs, created better unitiy between colors and stuff. Also added filters to graphs that needed them." />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/motorcoach_dashboard$guest_arrivals.coverage" NAME="guest_arrivals Coverage Results" MODIFIED="1794262447628" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/pages/analytics" />
+  </component>
+</project>
