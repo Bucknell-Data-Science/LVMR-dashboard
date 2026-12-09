@@ -1,6 +1,5 @@
 streamlit
 logging
-html
 pandas
 pathlib
 PIL
