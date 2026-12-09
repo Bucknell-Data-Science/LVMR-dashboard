@@ -2,3 +2,6 @@ streamlit
 logging
 pandas
 pathlib
+plotly.express
+country_converter
+us
